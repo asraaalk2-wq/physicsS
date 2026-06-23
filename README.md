@@ -2,4 +2,4 @@
 
 هذا المستودع يحتوي على رابط محاكاة تفاعلية تم إنشاؤها باستخدام Gemini.
 
-[اضغط هنا لفتح المحاكاة التفاعلية](https://share.gemini.google/TMrJXqlAJpcX)
+[اضغط هنا لفتح المحاكاة التفاعلية(https://share.gemini.google/OxMqUUL8BV0R)
